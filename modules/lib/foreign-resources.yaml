@@ -2,10 +2,10 @@ floatingui-core:
   license: MIT
   homepage: https://floating-ui.com
   authors: Floating UI authors
-  version: 1.8.0
+  version: 1.8.1
   type: tar
-  src: https://registry.npmjs.org/@floating-ui/core/-/core-1.8.0.tgz
-  integrity: sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==
+  src: https://registry.npmjs.org/@floating-ui/core/-/core-1.8.1.tgz
+  integrity: sha512-ICELHXRERaMRzWhB8/3NbOyS+2C/bCmb1xblaZnXoI8Uv5L1vRLtw7ZHKKWC3OXstsWfBxQQRYFWnJbE4pR1lA==
 
   dest:
     package/dist/floating-ui.core.umd.js:
@@ -16,10 +16,10 @@ floatingui-dom:
   license: MIT
   homepage: https://floating-ui.com
   authors: Floating UI authors
-  version: 1.8.0
+  version: 1.8.1
   type: tar
-  src: https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.0.tgz
-  integrity: sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg==
+  src: https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.1.tgz
+  integrity: sha512-KNnegGZCJPfvsRRI8EdkX2iV2VLeUgpRg2H7kN4a7YlYLHP1bT3KtN9PDMVdHRbKVSNiZTtyo+fLuVWFJ+RvxQ==
 
   dest:
     package/dist/floating-ui.dom.umd.js:
